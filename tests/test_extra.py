@@ -1,7 +1,6 @@
 """Test Extra."""
 import validators
 import pytest
-
 # =====================
 # Email Tests
 # =====================
