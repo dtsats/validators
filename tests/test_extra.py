@@ -4,7 +4,6 @@ import pytest
 # =====================
 # Email Tests
 # =====================
-
 def test_email_valid_simple():
     assert validators.email("test@example.com")
 
